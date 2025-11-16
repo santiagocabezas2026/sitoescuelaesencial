@@ -1,0 +1,126 @@
+Crea una página web usando HTML, CSS y JavaScript con Bootstrap. Usa Bootstrap para que sea responsiva. Agrega imágenes realistas, principalmente de niños en edad escolar de origen latino. Usa los colores y fuentes proporcionadas.
+Las secciones y textos de la web se encuentran descritos a continuación: 
+Concepto del Sitio Web: Campus Digital AUM - Educación Continua
+Un portal moderno y dinámico para la formación profesional de AUM, combinando la seriedad académica con la innovación tecnológica. El diseño será limpio y profesional, utilizando una paleta de colores distintiva y una tipografía clara para asegurar una experiencia de usuario superior. El asistente de IA será el diferenciador clave, ofreciendo personalización en la trayectoria educativa del usuario.
+Estructura de Páginas Clave:
+Inicio (Homepage)
+Programas (Catálogo de Cursos)
+Detalle del Programa
+Sobre Nosotros
+Contacto
+Asistente IA (Modal/Sección integrada)
+
+Elementos de Diseño y Componentes (Sistema de Diseño)
+Paleta de Colores:
+Naranja AUM (Acento Principal): #DD550C
+Negro Profundo (Navegación/Footer/Texto Principal): #1A1A1A (o similar, un negro casi puro para contraste)
+Blanco Limpio (Fondos): #FFFFFF
+Gris Oscuro (Texto Secundario/Bordes): #666666
+Verde Azulado (Secciones Destacadas/CTA Secundarios): #004c54
+
+Tipografía:
+Principal: Inter (Sans-serif) para todo el texto.
+Encabezados: Bold (700), Semi-Bold (600)
+Cuerpo: Regular (400), Medium (500)
+
+Iconografía:
+Utilizar un set de iconos profesionales y consistentes (ej. Font Awesome, Material Icons).
+
+Componentes Base:
+Botones:
+Primario: Fondo #DD550C, Texto Blanco, Hover: Naranja más oscuro.
+Secundario: Fondo Verde Azulado, Texto Blanco, Hover: Verde azulado más oscuro.
+Esquema (Ghost): Borde Naranja, Texto Naranja, Fondo Transparente.
+Formularios: Campos de entrada con bordes suaves, enfoque claro (borde Naranja), mensajes de validación en Rojo.
+Tarjetas: Bordes ligeramente redondeados, sombra sutil para profundidad.
+
+Layout y Secciones Clave:
+1. Header (Global)
+Logo AUM: A la izquierda, en Negro Profundo.
+
+Navegación Principal: Enlaces a "Programas", "Sobre Nosotros", "Contacto".
+Estilo limpio, con resaltado en Naranja AUM al pasar el ratón o en la página activa.
+CTA (Call to Action): Botón "Inscríbete" o "Explora Programas" en Naranja AUM.
+Icono de Asistente IA: Icono flotante o en el header para activar el asistente de IA.
+
+2. Hero Section Impactante (Homepage)
+Fondo: Imagen de alta calidad relacionada con el aprendizaje profesional (campus, gente estudiando, tecnología), con una superposición de color para mejorar la legibilidad del texto.
+Título Principal: "Eleva tu Carrera. Transforma tu Futuro." (Usando Inter Bold, color Blanco si el fondo es oscuro).
+Subtítulo: "Programas de educación continua diseñados para profesionales que buscan excelencia e innovación." (Inter Regular, color Blanco o Gris Oscuro).
+
+CTA Principal: "Explorar Programas" (Botón primario, Naranja AUM).
+Breadcrumbs (Migas de Pan): Pequeños enlaces de navegación que muestran la ubicación actual del usuario en el sitio (ej: Inicio > Programas > [Nombre del Programa]). Para la homepage, podrían ser simplemente "Inicio".
+
+3. Sistema de Navegación por Pestañas Dinámico (Sección de Programas)
+Pestañas/Filtros:
+Categorías principales: "Tecnología", "Negocios", "Liderazgo", "Salud", etc.
+Estilo de pestañas: Fondo Blanco, Borde Gris Oscuro para las inactivas. Pestaña activa con borde inferior Naranja AUM y texto en Negro Profundo.
+Contenido Dinámico: Al hacer clic en una pestaña, el contenido de las tarjetas de programas se actualiza sin recargar la página.
+
+4. Tarjetas de Programas Interactivas (Catálogo y Home)
+Cada tarjeta representa un programa o curso.
+Estructura de la Tarjeta:
+Imagen Destacada: Relevante para el programa.
+Título del Programa: Inter Semi-Bold, Negro Profundo.
+Breve Descripción: Inter Regular, Gris Oscuro.
+Metadatos: Duración, Modalidad (Online/Presencial), Certificación. Iconos claros.
+Botón: "Ver Detalles" (Botón secundario, Verde Azulado).
+Interacción: Efecto hover sutil (ej. ligera elevación, sombra más pronunciada).
+
+5. Asistente de Recomendación con IA
+Acceso: Botón flotante persistente en la esquina inferior derecha o icono en el header.
+Interfaz (Modal o Panel Lateral):
+Icono de chatbot/IA.
+Saludo: "Hola, soy tu Asistente. ¿En qué puedo ayudarte hoy?"
+Campos de entrada/Preguntas guiadas:
+
+"¿Cuál es tu área de interés principal?" (Con opciones predefinidas o campo de texto libre).
+
+"¿Qué habilidades te gustaría desarrollar?"
+"¿Cuál es tu nivel de experiencia actual?"
+"¿Cuánto tiempo tienes disponible para estudiar?"
+Resultados: Presenta 3-5 programas recomendados, con enlaces directos, basándose en las respuestas del usuario. Puede incluir un pequeño texto de "Por qué te recomendamos esto".
+Tecnología (Backend): Esto requeriría un modelo de lenguaje (LLM) o un sistema de reglas basado en la entrada del usuario y la base de datos de cursos.
+
+6. Formulario de Contacto con Validación
+Campos: Nombre, Email, Teléfono (opcional), Asunto, Mensaje.
+Estilo: Limpio, con etiquetas claras y placeholders.
+
+Validación:
+En tiempo real: Feedback visual al usuario (borde rojo si el campo es inválido, verde si es válido).
+Al enviar: Mensajes de error específicos si faltan campos o el formato es incorrecto.
+
+Mensaje de éxito al enviar.
+Botón: "Enviar Mensaje" (Botón primario, Naranja AUM).
+
+7. Footer Completo Multi-Columna
+Columna 1: Logo AUM y Descripción Breve: Misión o eslogan.
+
+Columna 2: Enlaces Rápidos:
+Programas, Sobre Nosotros, Contacto, Privacidad, Términos y Condiciones.
+Columna 3: Contacto:
+Dirección, Teléfono, Email.
+Iconos de redes sociales (LinkedIn, Facebook, Instagram) con enlaces.
+
+Columna 4: Suscríbete al Newsletter:
+
+Campo de entrada de email y botón "Suscribir".
+Copyright: © [Año] AUM. Todos los derechos reservados.
+
+Estilo: Fondo Negro Profundo, Texto Blanco o Gris Claro.
+
+Proceso de Desarrollo Sugerido (no con Google Sites):
+Planificación y Wireframing: Bocetos de las páginas.
+
+Diseño UI/UX (Figma/Adobe XD): Crear mockups de alta fidelidad con la paleta de colores y tipografía.
+
+Desarrollo Frontend:
+
+HTML: Estructura semántica.
+CSS/Sass: Implementar el sistema de diseño (variables, componentes).
+JavaScript (Vanilla JS/React/Vue): Para la navegación por pestañas dinámica, interactividad de tarjetas, validación de formularios y la interfaz del asistente IA.
+Desarrollo Backend (para Asistente IA y Formulario):
+Lenguaje: Python (Flask/Django), Node.js (Express) o PHP (Laravel).
+Base de Datos: Para almacenar la información de los programas y los datos del formulario.
+API para IA: Integrar un modelo de lenguaje (ej. OpenAI GPT) o desarrollar un sistema de recomendación basado en reglas y datos de cursos.
+Despliegue: Hosting en plataformas como Vercel, Netlify (frontend), Heroku, AWS, Google Cloud (backend).
